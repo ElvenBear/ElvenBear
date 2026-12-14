@@ -8,7 +8,7 @@
 
 <br/>
 
-I'm **aiwren** (**捣鼓熊**), an independent developer building **quiet, tactile, local-first software**. I prefer tools where computation and AI inference run directly on your own device rather than in someone else's cloud — no mandatory accounts, no telemetry walls, and your data stays in your hands.
+I'm **ElvenBear** (**精灵熊**), an independent developer building **quiet, tactile, local-first software**. I prefer tools where computation and AI inference run directly on your own device rather than in someone else's cloud — no mandatory accounts, no telemetry walls, and your data stays in your hands.
 
 - 🏠 **Personal Studio & Notes**: [tinkerai.cn](https://tinkerai.cn)
 - ✨ **FleetingGleam Official Site**: [gleam.tinkerai.cn](https://gleam.tinkerai.cn/)
