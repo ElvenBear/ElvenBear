@@ -1,34 +1,36 @@
 <div align="center">
 
 <a href="https://tinkerai.cn">
-  <img src="./assets/banner-en-v2.svg" alt="Hi, I'm ElvenBear — TinkerAI Studio" width="100%" />
+  <img src="./assets/banner-en-v2.svg" alt="Hi, I'm ElvenBear — independent developer" width="100%" />
 </a>
 
 </div>
 
-<br/>
+I'm **ElvenBear (精灵熊)**, an independent developer making thoughtful, local-first tools for photos, memories, and everyday work. I care about useful details, privacy, and software that feels good to use.
 
-I'm **ElvenBear** (**精灵熊**), an independent developer building **quiet, tactile, local-first software**. I prefer tools where computation and AI inference run directly on your own device rather than in someone else's cloud — no mandatory accounts, no telemetry walls, and your data stays in your hands.
+### Selected projects
 
-- 🏠 **Personal Studio & Notes**: [tinkerai.cn](https://tinkerai.cn)
-- ✨ **FleetingGleam Official Site**: [gleam.tinkerai.cn](https://gleam.tinkerai.cn/)
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **PhotoVeil** · iPhone | Turn photos into postcards, film frames, collectible tickets and 3D Live Photos. Also stitch long screenshots and remove sensitive details before sharing. | [App Store](https://apps.apple.com/us/app/photoveil-3d-photos-frames/id6839448434) |
+| **FleetingGleam** (惊鸿) · macOS & Android | Open-source, on-device AI photo culling: group similar shots, find the strongest frame, search by description, and export XMP. | [Source code](https://github.com/ElvenBear/FleetingGleam) · [Website](https://gleam.tinkerai.cn/) |
+| **教师日历** · In development | Illustrated school calendars for teachers, with weekly notes, important dates and print-friendly weekly, monthly and semester layouts. | [Website (中文)](https://calendar.tinkerai.cn/) |
+| **ClassDesk** (老师工作台) · In development | A teacher's daily workspace for attendance, homework tracking, timetable recognition and classroom displays. | [Project](https://tinkerai.cn/works/classdesk/) |
 
-### What I'm Building
+### Elsewhere
 
-- **[FleetingGleam (惊鸿)](https://github.com/ElvenBear/FleetingGleam)** — Open-source, on-device photo culling for **macOS (Apple Silicon)** and **Android**. Automatically groups burst shots from the same moment, ranks candidates with explainable multi-metric scoring, pairs RAW + JPEG files, supports natural-language photo search, and connects directly to home NAS shares over SMB. Built with `Rust`, `Tauri 2`, `Swift`, and `Kotlin`.
-- **[ClassDesk (老师工作台)](https://tinkerai.cn/works/classdesk/)** — A multi-platform workspace for homeroom teachers' daily workflows: mobile attendance and homework tracking in `Flutter`, a pure-JS grid detector + lightweight 40×40 CNN that reads hand-marked paper homework sheets in milliseconds, on-device `PP-OCRv6` timetable parsing, and an `Electron` classroom display client.
-- **[TinkerAI Window Studio (窗边工作间)](https://tinkerai.cn/works/window-room/)** — My personal website at [tinkerai.cn](https://tinkerai.cn): an isometric 3D studio built in `Blender` and distilled from a 26 MB scene into a 49 KB interactive first frame using camera ray-cast SVG contours and localized WebP motion strips.
+- [Personal studio & development notes](https://tinkerai.cn/) · a small interactive window-side studio
+- [Technical notes](https://tinkerai.cn/notes/) · on-device AI, image processing, and building better tools
 
 ---
 
-<details>
-<summary><b>🇨🇳 中文介绍 (Chinese Introduction)</b></summary>
-<br/>
+### 🇨🇳 关于我
 
-我是**捣鼓熊 (ElvenBear)**，平时喜欢做一些<strong>顺手、安静、本地优先（Local-First）</strong>的软件工具：能放在设备端本地跑通的计算与模型推理，就不依赖云端上传；没有多余的账号墙，数据始终留在用户自己手里。
+我是 **精灵熊（ElvenBear）**，一名独立开发者。喜欢做有温度、顺手、尊重隐私的软件，把照片、记忆和日常工作中繁琐的小事变得简单一些。
 
-- **[惊鸿 · FleetingGleam](https://github.com/ElvenBear/FleetingGleam)**（[中文官网](https://gleam.tinkerai.cn/zh/)）：运行在 Mac 与安卓手机上的开源本地照片筛选软件，把几千张照片里同一瞬间的连拍自动分组、多维可解释评分并标出最佳候选，支持中英文自然语言搜图与直连家庭 NAS。
-- **[老师工作台 · ClassDesk](https://tinkerai.cn/works/classdesk/)**：面向班主任日常工作的多端工作台，包含纯 JS 40×40 轻量卷积网络识别纸质作业登记表、端侧 PP-OCRv6 课表截图识别、教室大屏通知客户端与扫码授权 MCP 助手。
-- **[窗边工作间 · tinkerai.cn](https://tinkerai.cn)**：用 Blender 搭一间窗边小屋，通过相机射线拾取精确 SVG 轮廓与局部动作图条，把 26 MB 场景浓缩成 49 KB 的可交互个人主页（[阅读桌边技术手记 →](https://tinkerai.cn/notes/)）。
+- **[PhotoVeil](https://apps.apple.com/cn/app/photoveil-%E7%95%99%E5%BD%B1%E7%9B%B8%E6%A1%86%E4%B8%8E%E9%95%BF%E6%88%AA%E5%9B%BE%E6%8B%BC%E6%8E%A5/id6839448434)**：留影相框、明信片、照片票根、3D 实况运镜、长截图拼接与照片隐私工具，已上线 iPhone。
+- **[惊鸿 · FleetingGleam](https://github.com/ElvenBear/FleetingGleam)**：开源的本地 AI 照片筛选工具，帮你从大量照片中选出满意的一张，支持 Mac 和 Android。
+- **[教师日历](https://calendar.tinkerai.cn/)**：把校历、备忘和重要日子变成好看又能打印的日历，开发中。
+- **[老师工作台 · ClassDesk](https://tinkerai.cn/works/classdesk/)**：面向班主任的点名、作业登记、课表识别和课堂大屏工具，开发中。
 
-</details>
+欢迎来 [精灵熊的小窝](https://tinkerai.cn/) 看看我的作品和 [开发手记](https://tinkerai.cn/notes/)。
